@@ -1,6 +1,6 @@
 # Saba-ai778 – AI & ML Training Portfolio
 
-Welcome to **Saba-ai778**, a complete collection of AI and Machine Learning projects developed during my training. This repository demonstrates hands-on experience across **NLP, Deep Learning, Computer Vision, and Machine Learning techniques** using practical datasets and real-world examples.
+Welcome to **Saba-ai778**, a complete collection of AI and Machine Learning projects developed during my training. This repository demonstrates hands-on experience across **NLP, Deep Learning, and Machine Learning techniques** using practical datasets and real-world examples.
 
 ---
 
